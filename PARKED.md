@@ -12,7 +12,7 @@ One line each, with the exact step. The agent appends; the owner removes a line 
   ready in `store/lobby/out/{amazon,galaxy}`.
 - **Alexa.** No app has a skill yet. When one does, the skill's `skill.json` is discovered and the icons and
   card render automatically. Publishing needs an Amazon developer account.
-- **Hinge Pop: rejected 0.3.2 still carries build 0.3.2 (2026-11-30; still so 2026-12-03).** The 0.5.2 frames are staged in
+- **Hinge Pop: rejected 0.3.2 still carries build 0.3.2 (2026-11-30; still so 2026-12-04).** The 0.5.2 frames are staged in
   `hinge-pop/store/lobby/out/appstore`, not uploaded, because they show villains and a Journey map that
   build doesn't have. Owner: App Store Connect → Hinge Pop → iOS App → either create version 0.5.2 (and
   attach build 202611192141.1), or in 0.3.2 → Build → swap to 202611192141.1. Lobby pushes on the next run.
